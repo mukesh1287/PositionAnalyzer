@@ -1,0 +1,6131 @@
+{
+  "schema_version": "0.1",
+  "generated_at_utc": "2026-12-26T16:56:25.158318+00:00",
+  "engine": {
+    "path": "/opt/homebrew/bin/stockfish",
+    "identity": {
+      "name": "Stockfish 19",
+      "author": "the Stockfish developers (see AUTHORS file)"
+    },
+    "options_exposed": {
+      "Debug Log File": {
+        "type": "string",
+        "default": "<empty>",
+        "min": null,
+        "max": null,
+        "var": null
+      },
+      "NumaPolicy": {
+        "type": "string",
+        "default": "auto",
+        "min": null,
+        "max": null,
+        "var": null
+      },
+      "Threads": {
+        "type": "spin",
+        "default": 1,
+        "min": 1,
+        "max": 1024,
+        "var": null
+      },
+      "Hash": {
+        "type": "spin",
+        "default": 16,
+        "min": 1,
+        "max": 33554432,
+        "var": null
+      },
+      "Clear Hash": {
+        "type": "button",
+        "default": null,
+        "min": null,
+        "max": null,
+        "var": null
+      },
+      "Ponder": {
+        "type": "check",
+        "default": false,
+        "min": null,
+        "max": null,
+        "var": null
+      },
+      "MultiPV": {
+        "type": "spin",
+        "default": 1,
+        "min": 1,
+        "max": 256,
+        "var": null
+      },
+      "Skill Level": {
+        "type": "spin",
+        "default": 20,
+        "min": 0,
+        "max": 20,
+        "var": null
+      },
+      "Move Overhead": {
+        "type": "spin",
+        "default": 10,
+        "min": 0,
+        "max": 5000,
+        "var": null
+      },
+      "nodestime": {
+        "type": "spin",
+        "default": 0,
+        "min": 0,
+        "max": 10000,
+        "var": null
+      },
+      "UCI_Chess960": {
+        "type": "check",
+        "default": false,
+        "min": null,
+        "max": null,
+        "var": null
+      },
+      "UCI_LimitStrength": {
+        "type": "check",
+        "default": false,
+        "min": null,
+        "max": null,
+        "var": null
+      },
+      "UCI_Elo": {
+        "type": "spin",
+        "default": 1320,
+        "min": 1320,
+        "max": 3190,
+        "var": null
+      },
+      "UCI_ShowWDL": {
+        "type": "check",
+        "default": false,
+        "min": null,
+        "max": null,
+        "var": null
+      },
+      "SyzygyPath": {
+        "type": "string",
+        "default": "<empty>",
+        "min": null,
+        "max": null,
+        "var": null
+      },
+      "SyzygyProbeDepth": {
+        "type": "spin",
+        "default": 1,
+        "min": 1,
+        "max": 100,
+        "var": null
+      },
+      "Syzygy50MoveRule": {
+        "type": "check",
+        "default": true,
+        "min": null,
+        "max": null,
+        "var": null
+      },
+      "SyzygyProbeLimit": {
+        "type": "spin",
+        "default": 7,
+        "min": 0,
+        "max": 7,
+        "var": null
+      },
+      "EvalFile": {
+        "type": "string",
+        "default": "nn-1a298aa575a0.nnue",
+        "min": null,
+        "max": null,
+        "var": null
+      }
+    },
+    "configured_options": {
+      "Threads": 1,
+      "Hash": 64,
+      "UCI_ShowWDL": true
+    },
+    "prohibited_weakening_options_used": []
+  },
+  "runner": {
+    "python": "3.9.6",
+    "python_chess": "1.11.2",
+    "threads": 1,
+    "hash_mb": 64,
+    "multi_pv_values": [
+      1,
+      3,
+      5
+    ],
+    "search_budgets": [
+      {
+        "kind": "depth",
+        "value": 10
+      },
+      {
+        "kind": "nodes",
+        "value": 100000
+      }
+    ]
+  },
+  "positions": [
+    {
+      "id": "00sHx",
+      "source": {
+        "provider": "Lichess Puzzle Database",
+        "puzzle_id": "00sHx",
+        "puzzle_url": "https://lichess.org/training/00sHx",
+        "game_url": "https://lichess.org/yyznGmXs/black#34",
+        "license": "CC0 1.0",
+        "themes": [
+          "mate",
+          "mateIn2",
+          "middlegame",
+          "short"
+        ],
+        "rating": 1760,
+        "popularity": 83,
+        "record_fen_before_setup": "q3k1nr/1pp1nQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 b k - 0 17",
+        "moves_uci": [
+          "e8d7",
+          "a2e6",
+          "d7d8",
+          "f7f8"
+        ],
+        "setup_move_uci": "e8d7",
+        "solution_uci": [
+          "a2e6",
+          "d7d8",
+          "f7f8"
+        ],
+        "source_record": "Official Lichess database page sample row."
+      },
+      "display_fen": "q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "side_to_study": "white"
+    },
+    {
+      "id": "DOTn5",
+      "source": {
+        "provider": "Lichess Puzzle Database",
+        "puzzle_id": "DOTn5",
+        "puzzle_url": "https://lichess.org/training/DOTn5",
+        "game_url": "https://lichess.org/AOCvMkRL#37",
+        "license": "CC0 1.0",
+        "themes": [
+          "advantage",
+          "defensiveMove",
+          "middlegame",
+          "quietMove",
+          "veryLong"
+        ],
+        "rating": 3216,
+        "popularity": 91,
+        "record_fen_before_setup": "r2k3r/pp4p1/n5Q1/q4p2/3pn1P1/B3P2P/PP2KP2/R4B1R w - - 0 19",
+        "moves_uci": [
+          "g6f5",
+          "a5d2",
+          "e2f3",
+          "d2f2",
+          "f3e4",
+          "f2e3",
+          "e4d5",
+          "a6c7",
+          "d5c5",
+          "h8e8",
+          "c5b4",
+          "e8e4",
+          "f5f8",
+          "c7e8"
+        ],
+        "setup_move_uci": "g6f5",
+        "solution_uci": [
+          "a5d2",
+          "e2f3",
+          "d2f2",
+          "f3e4",
+          "f2e3",
+          "e4d5",
+          "a6c7",
+          "d5c5",
+          "h8e8",
+          "c5b4",
+          "e8e4",
+          "f5f8",
+          "c7e8"
+        ],
+        "source_record": "Lichess forum post reproducing a Lichess database row."
+      },
+      "display_fen": "r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "side_to_study": "black"
+    },
+    {
+      "id": "00sJ9",
+      "source": {
+        "provider": "Lichess Puzzle Database",
+        "puzzle_id": "00sJ9",
+        "puzzle_url": "https://lichess.org/training/00sJ9",
+        "game_url": "https://lichess.org/gyFeQsOE#35",
+        "license": "CC0 1.0",
+        "themes": [
+          "advantage",
+          "attraction",
+          "fork",
+          "middlegame",
+          "sacrifice",
+          "veryLong"
+        ],
+        "rating": 2671,
+        "popularity": 87,
+        "record_fen_before_setup": "r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQR3/PPB2PP1/R1B3K1 w - - 5 18",
+        "moves_uci": [
+          "e3g3",
+          "e8e1",
+          "g1h2",
+          "e1c1",
+          "a1c1",
+          "f4h6",
+          "h2g1",
+          "h6c1"
+        ],
+        "setup_move_uci": "e3g3",
+        "solution_uci": [
+          "e8e1",
+          "g1h2",
+          "e1c1",
+          "a1c1",
+          "f4h6",
+          "h2g1",
+          "h6c1"
+        ],
+        "source_record": "Official Lichess database page sample row."
+      },
+      "display_fen": "r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "side_to_study": "black"
+    }
+  ],
+  "runs": [
+    {
+      "position_id": "00sHx",
+      "position_fen": "q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "side_to_move": "white",
+      "multipv_requested": 1,
+      "limit": {
+        "kind": "depth",
+        "value": 10
+      },
+      "uci_position_command": "position fen q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 1"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go depth 10",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.004797,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "mate",
+            "value": 2,
+            "normalized_score_text": "mate 2"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a2e6",
+            "d7d8",
+            "f7f8"
+          ],
+          "pv_san": [
+            "Be6+",
+            "Kd8",
+            "Qf8#"
+          ],
+          "first_move_uci": "a2e6",
+          "first_move_san": "Be6+",
+          "completed_depth": 10,
+          "selective_depth": 4,
+          "nodes": 626,
+          "elapsed_seconds": 0.001,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "a2e6",
+              "san": "Be6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7f8",
+              "san": "Qf8#",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "checkmate_on_replayed_line",
+              "after_ply": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sHx",
+      "position_fen": "q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "side_to_move": "white",
+      "multipv_requested": 1,
+      "limit": {
+        "kind": "nodes",
+        "value": 100000
+      },
+      "uci_position_command": "position fen q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 1"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go nodes 100000",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.014253,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "mate",
+            "value": 2,
+            "normalized_score_text": "mate 2"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a2e6",
+            "d7d8",
+            "f7f8"
+          ],
+          "pv_san": [
+            "Be6+",
+            "Kd8",
+            "Qf8#"
+          ],
+          "first_move_uci": "a2e6",
+          "first_move_san": "Be6+",
+          "completed_depth": 245,
+          "selective_depth": 4,
+          "nodes": 16717,
+          "elapsed_seconds": 0.002,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "a2e6",
+              "san": "Be6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7f8",
+              "san": "Qf8#",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "checkmate_on_replayed_line",
+              "after_ply": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sHx",
+      "position_fen": "q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "side_to_move": "white",
+      "multipv_requested": 3,
+      "limit": {
+        "kind": "depth",
+        "value": 10
+      },
+      "uci_position_command": "position fen q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 3"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go depth 10",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.008043,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "mate",
+            "value": 2,
+            "normalized_score_text": "mate 2"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a2e6",
+            "d7d8",
+            "f7f8"
+          ],
+          "pv_san": [
+            "Be6+",
+            "Kd8",
+            "Qf8#"
+          ],
+          "first_move_uci": "a2e6",
+          "first_move_san": "Be6+",
+          "completed_depth": 10,
+          "selective_depth": 4,
+          "nodes": 3489,
+          "elapsed_seconds": 0.004,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "a2e6",
+              "san": "Be6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7f8",
+              "san": "Qf8#",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "checkmate_on_replayed_line",
+              "after_ply": 3
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -324,
+            "normalized_score_text": "cp -324"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "g2f3",
+            "d6d5",
+            "f7g7",
+            "a8a3"
+          ],
+          "pv_san": [
+            "gxf3",
+            "d5",
+            "Qxg7",
+            "Qxa3"
+          ],
+          "first_move_uci": "g2f3",
+          "first_move_san": "gxf3",
+          "completed_depth": 10,
+          "selective_depth": 12,
+          "nodes": 3489,
+          "elapsed_seconds": 0.004,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "g2f3",
+              "san": "gxf3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7g7",
+              "san": "Qxg7",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "black",
+              "uci": "a8a3",
+              "san": "Qxa3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 18,
+                "black": 25
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -389,
+            "normalized_score_text": "cp -389"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "h2h3",
+            "a8e8",
+            "f7g7",
+            "e8g6"
+          ],
+          "pv_san": [
+            "h3",
+            "Qe8",
+            "Qxg7",
+            "Qg6"
+          ],
+          "first_move_uci": "h2h3",
+          "first_move_san": "h3",
+          "completed_depth": 10,
+          "selective_depth": 13,
+          "nodes": 3489,
+          "elapsed_seconds": 0.004,
+          "replay_facts": [
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7g7",
+              "san": "Qxg7",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 21,
+                "black": 28
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sHx",
+      "position_fen": "q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "side_to_move": "white",
+      "multipv_requested": 3,
+      "limit": {
+        "kind": "nodes",
+        "value": 100000
+      },
+      "uci_position_command": "position fen q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 3"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go nodes 100000",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.168147,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "mate",
+            "value": 2,
+            "normalized_score_text": "mate 2"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a2e6",
+            "d7d8",
+            "f7f8"
+          ],
+          "pv_san": [
+            "Be6+",
+            "Kd8",
+            "Qf8#"
+          ],
+          "first_move_uci": "a2e6",
+          "first_move_san": "Be6+",
+          "completed_depth": 17,
+          "selective_depth": 4,
+          "nodes": 100098,
+          "elapsed_seconds": 0.164,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "a2e6",
+              "san": "Be6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7f8",
+              "san": "Qf8#",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "checkmate_on_replayed_line",
+              "after_ply": 3
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -451,
+            "normalized_score_text": "cp -451"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "g2f3",
+            "d6d5",
+            "a2d5",
+            "a8a3",
+            "d5e6",
+            "d7d6",
+            "e6c4",
+            "a3a1",
+            "f1e2",
+            "a1b2",
+            "e2d1",
+            "b2b1",
+            "d1d2"
+          ],
+          "pv_san": [
+            "gxf3",
+            "d5",
+            "Bxd5",
+            "Qxa3",
+            "Be6+",
+            "Kd6",
+            "Bc4",
+            "Qa1+",
+            "Ke2",
+            "Qb2+",
+            "Kd1",
+            "Qb1+",
+            "Kd2"
+          ],
+          "first_move_uci": "g2f3",
+          "first_move_san": "gxf3",
+          "completed_depth": 17,
+          "selective_depth": 20,
+          "nodes": 100098,
+          "elapsed_seconds": 0.164,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "g2f3",
+              "san": "gxf3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "a2d5",
+              "san": "Bxd5",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "black",
+              "uci": "a8a3",
+              "san": "Qxa3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "white",
+              "uci": "d5e6",
+              "san": "Be6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 8,
+              "side": "black",
+              "uci": "a3a1",
+              "san": "Qa1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 10,
+              "side": "black",
+              "uci": "a1b2",
+              "san": "Qb2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 12,
+              "side": "black",
+              "uci": "b2b1",
+              "san": "Qb1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 18,
+                "black": 25
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -497,
+            "normalized_score_text": "cp -497"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a3d6",
+            "f3g4",
+            "h2h3",
+            "c7d6",
+            "h3g4",
+            "d7c7",
+            "a2c4",
+            "a8d8",
+            "b5b6",
+            "c7b6",
+            "f7f2",
+            "b6c7"
+          ],
+          "pv_san": [
+            "Bxd6",
+            "Bg4",
+            "h3",
+            "cxd6",
+            "hxg4",
+            "Kc7",
+            "Bc4",
+            "Qd8",
+            "b6+",
+            "Kxb6",
+            "Qf2+",
+            "Kc7"
+          ],
+          "first_move_uci": "a3d6",
+          "first_move_san": "Bxd6",
+          "completed_depth": 16,
+          "selective_depth": 21,
+          "nodes": 100098,
+          "elapsed_seconds": 0.164,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "a3d6",
+              "san": "Bxd6",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "black",
+              "uci": "c7d6",
+              "san": "cxd6",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "white",
+              "uci": "h3g4",
+              "san": "hxg4",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 9,
+              "side": "white",
+              "uci": "b5b6",
+              "san": "b6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 10,
+              "side": "black",
+              "uci": "c7b6",
+              "san": "Kxb6",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 11,
+              "side": "white",
+              "uci": "f7f2",
+              "san": "Qf2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 17,
+                "black": 25
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sHx",
+      "position_fen": "q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "side_to_move": "white",
+      "multipv_requested": 5,
+      "limit": {
+        "kind": "depth",
+        "value": 10
+      },
+      "uci_position_command": "position fen q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 5"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go depth 10",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.01425,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "mate",
+            "value": 2,
+            "normalized_score_text": "mate 2"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a2e6",
+            "d7d8",
+            "f7f8"
+          ],
+          "pv_san": [
+            "Be6+",
+            "Kd8",
+            "Qf8#"
+          ],
+          "first_move_uci": "a2e6",
+          "first_move_san": "Be6+",
+          "completed_depth": 10,
+          "selective_depth": 4,
+          "nodes": 8219,
+          "elapsed_seconds": 0.01,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "a2e6",
+              "san": "Be6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7f8",
+              "san": "Qf8#",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "checkmate_on_replayed_line",
+              "after_ply": 3
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -344,
+            "normalized_score_text": "cp -344"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "g2f3",
+            "d6d5",
+            "f7g7",
+            "a8a3",
+            "a2d5",
+            "a3c1",
+            "f1g2",
+            "c1d2",
+            "g2h3"
+          ],
+          "pv_san": [
+            "gxf3",
+            "d5",
+            "Qxg7",
+            "Qxa3",
+            "Bxd5",
+            "Qc1+",
+            "Kg2",
+            "Qd2+",
+            "Kh3"
+          ],
+          "first_move_uci": "g2f3",
+          "first_move_san": "gxf3",
+          "completed_depth": 10,
+          "selective_depth": 14,
+          "nodes": 8219,
+          "elapsed_seconds": 0.01,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "g2f3",
+              "san": "gxf3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7g7",
+              "san": "Qxg7",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "black",
+              "uci": "a8a3",
+              "san": "Qxa3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "white",
+              "uci": "a2d5",
+              "san": "Bxd5",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "black",
+              "uci": "a3c1",
+              "san": "Qc1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 8,
+              "side": "black",
+              "uci": "c1d2",
+              "san": "Qd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 18,
+                "black": 24
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -352,
+            "normalized_score_text": "cp -352"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a3d6",
+            "c7d6",
+            "f7e6",
+            "d7d8",
+            "e6d6",
+            "d8e8",
+            "d6e6",
+            "f3e2",
+            "f1e1"
+          ],
+          "pv_san": [
+            "Bxd6",
+            "cxd6",
+            "Qe6+",
+            "Kd8",
+            "Qxd6+",
+            "Ke8",
+            "Qe6",
+            "Be2+",
+            "Ke1"
+          ],
+          "first_move_uci": "a3d6",
+          "first_move_san": "Bxd6",
+          "completed_depth": 10,
+          "selective_depth": 11,
+          "nodes": 8219,
+          "elapsed_seconds": 0.01,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "a3d6",
+              "san": "Bxd6",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "black",
+              "uci": "c7d6",
+              "san": "cxd6",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7e6",
+              "san": "Qe6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 5,
+              "side": "white",
+              "uci": "e6d6",
+              "san": "Qxd6+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 8,
+              "side": "black",
+              "uci": "f3e2",
+              "san": "Be2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 18,
+                "black": 27
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -354,
+            "normalized_score_text": "cp -354"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f7e6",
+            "d7d8",
+            "a3d6",
+            "c7d6"
+          ],
+          "pv_san": [
+            "Qe6+",
+            "Kd8",
+            "Bxd6",
+            "cxd6"
+          ],
+          "first_move_uci": "f7e6",
+          "first_move_san": "Qe6+",
+          "completed_depth": 10,
+          "selective_depth": 18,
+          "nodes": 8219,
+          "elapsed_seconds": 0.01,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "f7e6",
+              "san": "Qe6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "a3d6",
+              "san": "Bxd6",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "black",
+              "uci": "c7d6",
+              "san": "cxd6",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 18,
+                "black": 28
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -465,
+            "normalized_score_text": "cp -465"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "h2h3",
+            "d6d5",
+            "a2d5",
+            "a8a3",
+            "g2f3",
+            "g8h6",
+            "f7g7",
+            "a3c1",
+            "f1e2"
+          ],
+          "pv_san": [
+            "h3",
+            "d5",
+            "Bxd5",
+            "Qxa3",
+            "gxf3",
+            "Nh6",
+            "Qxg7",
+            "Qc1+",
+            "Ke2"
+          ],
+          "first_move_uci": "h2h3",
+          "first_move_san": "h3",
+          "completed_depth": 10,
+          "selective_depth": 16,
+          "nodes": 8219,
+          "elapsed_seconds": 0.01,
+          "replay_facts": [
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "a2d5",
+              "san": "Bxd5",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "black",
+              "uci": "a8a3",
+              "san": "Qxa3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "white",
+              "uci": "g2f3",
+              "san": "gxf3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 7,
+              "side": "white",
+              "uci": "f7g7",
+              "san": "Qxg7",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 8,
+              "side": "black",
+              "uci": "a3c1",
+              "san": "Qc1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 18,
+                "black": 24
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sHx",
+      "position_fen": "q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "side_to_move": "white",
+      "multipv_requested": 5,
+      "limit": {
+        "kind": "nodes",
+        "value": 100000
+      },
+      "uci_position_command": "position fen q5nr/1ppknQpp/3p4/1P2p3/4P3/B1PP1b2/B5PP/5K2 w - - 1 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 5"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go nodes 100000",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.175361,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "mate",
+            "value": 2,
+            "normalized_score_text": "mate 2"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a2e6",
+            "d7d8",
+            "f7f8"
+          ],
+          "pv_san": [
+            "Be6+",
+            "Kd8",
+            "Qf8#"
+          ],
+          "first_move_uci": "a2e6",
+          "first_move_san": "Be6+",
+          "completed_depth": 13,
+          "selective_depth": 4,
+          "nodes": 100130,
+          "elapsed_seconds": 0.171,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "a2e6",
+              "san": "Be6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7f8",
+              "san": "Qf8#",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "checkmate_on_replayed_line",
+              "after_ply": 3
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -393,
+            "normalized_score_text": "cp -393"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "g2f3",
+            "d6d5",
+            "a2d5",
+            "a8a3",
+            "f7g7",
+            "a3c1",
+            "f1f2"
+          ],
+          "pv_san": [
+            "gxf3",
+            "d5",
+            "Bxd5",
+            "Qxa3",
+            "Qxg7",
+            "Qc1+",
+            "Kf2"
+          ],
+          "first_move_uci": "g2f3",
+          "first_move_san": "gxf3",
+          "completed_depth": 13,
+          "selective_depth": 21,
+          "nodes": 100130,
+          "elapsed_seconds": 0.171,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "g2f3",
+              "san": "gxf3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "a2d5",
+              "san": "Bxd5",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "black",
+              "uci": "a8a3",
+              "san": "Qxa3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "white",
+              "uci": "f7g7",
+              "san": "Qxg7",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "black",
+              "uci": "a3c1",
+              "san": "Qc1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 18,
+                "black": 24
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -458,
+            "normalized_score_text": "cp -458"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f7e6",
+            "d7d8",
+            "a3d6",
+            "c7d6",
+            "e6d6",
+            "d8e8",
+            "a2e6",
+            "g8f6",
+            "g2f3",
+            "h7h5",
+            "d3d4"
+          ],
+          "pv_san": [
+            "Qe6+",
+            "Kd8",
+            "Bxd6",
+            "cxd6",
+            "Qxd6+",
+            "Ke8",
+            "Be6",
+            "Nf6",
+            "gxf3",
+            "h5",
+            "d4"
+          ],
+          "first_move_uci": "f7e6",
+          "first_move_san": "Qe6+",
+          "completed_depth": 12,
+          "selective_depth": 23,
+          "nodes": 100130,
+          "elapsed_seconds": 0.171,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "f7e6",
+              "san": "Qe6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "a3d6",
+              "san": "Bxd6",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "black",
+              "uci": "c7d6",
+              "san": "cxd6",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "white",
+              "uci": "e6d6",
+              "san": "Qxd6+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 9,
+              "side": "white",
+              "uci": "g2f3",
+              "san": "gxf3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 18,
+                "black": 24
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -483,
+            "normalized_score_text": "cp -483"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a3d6",
+            "c7d6",
+            "h2h3",
+            "h7h5",
+            "a2e6",
+            "d7c7",
+            "f7g7",
+            "a8a1",
+            "f1f2",
+            "a1c3",
+            "f2f3"
+          ],
+          "pv_san": [
+            "Bxd6",
+            "cxd6",
+            "h3",
+            "h5",
+            "Be6+",
+            "Kc7",
+            "Qxg7",
+            "Qa1+",
+            "Kf2",
+            "Qxc3",
+            "Kxf3"
+          ],
+          "first_move_uci": "a3d6",
+          "first_move_san": "Bxd6",
+          "completed_depth": 12,
+          "selective_depth": 23,
+          "nodes": 100130,
+          "elapsed_seconds": 0.171,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "white",
+              "uci": "a3d6",
+              "san": "Bxd6",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "black",
+              "uci": "c7d6",
+              "san": "cxd6",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "white",
+              "uci": "a2e6",
+              "san": "Be6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "white",
+              "uci": "f7g7",
+              "san": "Qxg7",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 8,
+              "side": "black",
+              "uci": "a8a1",
+              "san": "Qa1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 10,
+              "side": "black",
+              "uci": "a1c3",
+              "san": "Qxc3",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 11,
+              "side": "white",
+              "uci": "f2f3",
+              "san": "Kxf3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 17,
+                "black": 24
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "white",
+            "type": "centipawns",
+            "value": -499,
+            "normalized_score_text": "cp -499"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "h2h3",
+            "d6d5",
+            "f7g7",
+            "a8a3",
+            "a2d5",
+            "a3c1",
+            "f1f2",
+            "c1h6",
+            "g7h8",
+            "e7d5",
+            "h8g8",
+            "h6e3",
+            "f2g3"
+          ],
+          "pv_san": [
+            "h3",
+            "d5",
+            "Qxg7",
+            "Qxa3",
+            "Bxd5",
+            "Qc1+",
+            "Kf2",
+            "Qh6",
+            "Qxh8",
+            "Nxd5",
+            "Qxg8",
+            "Qe3+",
+            "Kg3"
+          ],
+          "first_move_uci": "h2h3",
+          "first_move_san": "h3",
+          "completed_depth": 12,
+          "selective_depth": 19,
+          "nodes": 100130,
+          "elapsed_seconds": 0.171,
+          "replay_facts": [
+            {
+              "ply": 3,
+              "side": "white",
+              "uci": "f7g7",
+              "san": "Qxg7",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "black",
+              "uci": "a8a3",
+              "san": "Qxa3",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "white",
+              "uci": "a2d5",
+              "san": "Bxd5",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "black",
+              "uci": "a3c1",
+              "san": "Qc1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 9,
+              "side": "white",
+              "uci": "g7h8",
+              "san": "Qxh8",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 10,
+              "side": "black",
+              "uci": "e7d5",
+              "san": "Nxd5",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 11,
+              "side": "white",
+              "uci": "h8g8",
+              "san": "Qxg8",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 12,
+              "side": "black",
+              "uci": "h6e3",
+              "san": "Qe3+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 21,
+                "black": 29
+              },
+              "final": {
+                "white": 15,
+                "black": 19
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "DOTn5",
+      "position_fen": "r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "side_to_move": "black",
+      "multipv_requested": 1,
+      "limit": {
+        "kind": "depth",
+        "value": 10
+      },
+      "uci_position_command": "position fen r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 1"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go depth 10",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.006794,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 206,
+            "normalized_score_text": "cp 206"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 995,
+            "draws": 5,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5d2",
+            "e2f3",
+            "d2f2",
+            "f3e4",
+            "f2e3",
+            "e4d5",
+            "a6c7",
+            "d5c4",
+            "b7b5",
+            "c4b4"
+          ],
+          "pv_san": [
+            "Qd2+",
+            "Kf3",
+            "Qxf2+",
+            "Kxe4",
+            "Qxe3+",
+            "Kd5",
+            "Nc7+",
+            "Kc4",
+            "b5+",
+            "Kb4"
+          ],
+          "first_move_uci": "a5d2",
+          "first_move_san": "Qd2+",
+          "completed_depth": 10,
+          "selective_depth": 19,
+          "nodes": 2783,
+          "elapsed_seconds": 0.002,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5d2",
+              "san": "Qd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "d2f2",
+              "san": "Qxf2+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "f3e4",
+              "san": "Kxe4",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f2e3",
+              "san": "Qxe3+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "a6c7",
+              "san": "Nc7+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "b7b5",
+              "san": "b5+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 29,
+                "black": 26
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "DOTn5",
+      "position_fen": "r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "side_to_move": "black",
+      "multipv_requested": 1,
+      "limit": {
+        "kind": "nodes",
+        "value": 100000
+      },
+      "uci_position_command": "position fen r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 1"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go nodes 100000",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.153639,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 41,
+            "normalized_score_text": "cp 41"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 51,
+            "draws": 948,
+            "losses": 1,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5d2",
+            "e2f3"
+          ],
+          "pv_san": [
+            "Qd2+",
+            "Kf3"
+          ],
+          "first_move_uci": "a5d2",
+          "first_move_san": "Qd2+",
+          "completed_depth": 16,
+          "selective_depth": 23,
+          "nodes": 100139,
+          "elapsed_seconds": 0.15,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5d2",
+              "san": "Qd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "DOTn5",
+      "position_fen": "r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "side_to_move": "black",
+      "multipv_requested": 3,
+      "limit": {
+        "kind": "depth",
+        "value": 10
+      },
+      "uci_position_command": "position fen r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 3"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go depth 10",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.070455,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 220,
+            "normalized_score_text": "cp 220"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 997,
+            "draws": 3,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5d2",
+            "e2f3",
+            "d2f2",
+            "f3e4",
+            "f2e3",
+            "e4d5",
+            "a6c7",
+            "d5c5"
+          ],
+          "pv_san": [
+            "Qd2+",
+            "Kf3",
+            "Qxf2+",
+            "Kxe4",
+            "Qxe3+",
+            "Kd5",
+            "Nc7+",
+            "Kc5"
+          ],
+          "first_move_uci": "a5d2",
+          "first_move_san": "Qd2+",
+          "completed_depth": 10,
+          "selective_depth": 17,
+          "nodes": 50799,
+          "elapsed_seconds": 0.066,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5d2",
+              "san": "Qd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "d2f2",
+              "san": "Qxf2+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "f3e4",
+              "san": "Kxe4",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f2e3",
+              "san": "Qxe3+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "a6c7",
+              "san": "Nc7+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 29,
+                "black": 26
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -444,
+            "normalized_score_text": "cp -444"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5f5",
+            "g4f5",
+            "a8c8",
+            "h1g1",
+            "d4d3",
+            "e2d3",
+            "e4f2",
+            "d3e2",
+            "f2h3",
+            "a1d1",
+            "d8e8",
+            "g1g7"
+          ],
+          "pv_san": [
+            "Qxf5",
+            "gxf5",
+            "Rc8",
+            "Rg1",
+            "d3+",
+            "Kxd3",
+            "Nxf2+",
+            "Ke2",
+            "Nxh3",
+            "Rd1+",
+            "Ke8",
+            "Rxg7"
+          ],
+          "first_move_uci": "a5f5",
+          "first_move_san": "Qxf5",
+          "completed_depth": 10,
+          "selective_depth": 20,
+          "nodes": 50799,
+          "elapsed_seconds": 0.066,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "g4f5",
+              "san": "gxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "d4d3",
+              "san": "d3+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "e2d3",
+              "san": "Kxd3",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "e4f2",
+              "san": "Nxf2+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "f2h3",
+              "san": "Nxh3",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "a1d1",
+              "san": "Rd1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 12,
+              "side": "white",
+              "uci": "g1g7",
+              "san": "Rxg7",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 20,
+                "black": 18
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -549,
+            "normalized_score_text": "cp -549"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a6c5",
+            "a1d1",
+            "a5b5",
+            "e2f3",
+            "b5c6",
+            "d1d4",
+            "d8c7",
+            "a3c5",
+            "e4c5",
+            "f5d5",
+            "a8f8"
+          ],
+          "pv_san": [
+            "Nac5",
+            "Rd1",
+            "Qb5+",
+            "Kf3",
+            "Qc6",
+            "Rxd4+",
+            "Kc7",
+            "Bxc5",
+            "Nxc5+",
+            "Qd5",
+            "Raf8+"
+          ],
+          "first_move_uci": "a6c5",
+          "first_move_san": "Nac5",
+          "completed_depth": 10,
+          "selective_depth": 23,
+          "nodes": 50799,
+          "elapsed_seconds": 0.066,
+          "replay_facts": [
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "a5b5",
+              "san": "Qb5+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "d1d4",
+              "san": "Rxd4+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 8,
+              "side": "white",
+              "uci": "a3c5",
+              "san": "Bxc5",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "e4c5",
+              "san": "Nxc5+",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": true
+            },
+            {
+              "ply": 11,
+              "side": "black",
+              "uci": "a8f8",
+              "san": "Raf8+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 28,
+                "black": 25
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "DOTn5",
+      "position_fen": "r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "side_to_move": "black",
+      "multipv_requested": 3,
+      "limit": {
+        "kind": "nodes",
+        "value": 100000
+      },
+      "uci_position_command": "position fen r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 3"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go nodes 100000",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.14492,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 47,
+            "normalized_score_text": "cp 47"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 69,
+            "draws": 930,
+            "losses": 1,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5d2",
+            "e2f3"
+          ],
+          "pv_san": [
+            "Qd2+",
+            "Kf3"
+          ],
+          "first_move_uci": "a5d2",
+          "first_move_san": "Qd2+",
+          "completed_depth": 12,
+          "selective_depth": 22,
+          "nodes": 100115,
+          "elapsed_seconds": 0.141,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5d2",
+              "san": "Qd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -425,
+            "normalized_score_text": "cp -425"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5f5",
+            "g4f5",
+            "a8c8",
+            "h1g1",
+            "b7b5",
+            "a1d1"
+          ],
+          "pv_san": [
+            "Qxf5",
+            "gxf5",
+            "Rc8",
+            "Rg1",
+            "b5",
+            "Rd1"
+          ],
+          "first_move_uci": "a5f5",
+          "first_move_san": "Qxf5",
+          "completed_depth": 11,
+          "selective_depth": 15,
+          "nodes": 100115,
+          "elapsed_seconds": 0.141,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "g4f5",
+              "san": "gxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 22,
+                "black": 20
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -500,
+            "normalized_score_text": "cp -500"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "d4d3",
+            "e2f3",
+            "a5f5",
+            "g4f5",
+            "e4d2",
+            "f3g3",
+            "d2f1",
+            "a1f1",
+            "b7b5",
+            "f1d1"
+          ],
+          "pv_san": [
+            "d3+",
+            "Kf3",
+            "Qxf5+",
+            "gxf5",
+            "Nd2+",
+            "Kg3",
+            "Nxf1+",
+            "Raxf1",
+            "b5",
+            "Rd1"
+          ],
+          "first_move_uci": "d4d3",
+          "first_move_san": "d3+",
+          "completed_depth": 11,
+          "selective_depth": 20,
+          "nodes": 100115,
+          "elapsed_seconds": 0.141,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "d4d3",
+              "san": "d3+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "a5f5",
+              "san": "Qxf5+",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": true
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "g4f5",
+              "san": "gxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "e4d2",
+              "san": "Nd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "d2f1",
+              "san": "Nxf1+",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": true
+            },
+            {
+              "ply": 8,
+              "side": "white",
+              "uci": "a1f1",
+              "san": "Raxf1",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 19,
+                "black": 17
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "DOTn5",
+      "position_fen": "r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "side_to_move": "black",
+      "multipv_requested": 5,
+      "limit": {
+        "kind": "depth",
+        "value": 10
+      },
+      "uci_position_command": "position fen r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 5"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go depth 10",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.135806,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 216,
+            "normalized_score_text": "cp 216"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 997,
+            "draws": 3,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5d2",
+            "e2f3",
+            "d2f2",
+            "f3e4",
+            "f2e3",
+            "e4d5",
+            "a6c7",
+            "d5c4"
+          ],
+          "pv_san": [
+            "Qd2+",
+            "Kf3",
+            "Qxf2+",
+            "Kxe4",
+            "Qxe3+",
+            "Kd5",
+            "Nc7+",
+            "Kc4"
+          ],
+          "first_move_uci": "a5d2",
+          "first_move_san": "Qd2+",
+          "completed_depth": 10,
+          "selective_depth": 11,
+          "nodes": 94694,
+          "elapsed_seconds": 0.131,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5d2",
+              "san": "Qd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "d2f2",
+              "san": "Qxf2+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "f3e4",
+              "san": "Kxe4",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f2e3",
+              "san": "Qxe3+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "a6c7",
+              "san": "Nc7+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 29,
+                "black": 26
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -482,
+            "normalized_score_text": "cp -482"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "d4d3",
+            "e2f3",
+            "e4d2",
+            "f3g2",
+            "a5f5",
+            "g4f5",
+            "h8h5",
+            "h1g1",
+            "b7b5"
+          ],
+          "pv_san": [
+            "d3+",
+            "Kf3",
+            "Nd2+",
+            "Kg2",
+            "Qxf5",
+            "gxf5",
+            "Rh5",
+            "Rg1",
+            "b5"
+          ],
+          "first_move_uci": "d4d3",
+          "first_move_san": "d3+",
+          "completed_depth": 10,
+          "selective_depth": 19,
+          "nodes": 94694,
+          "elapsed_seconds": 0.131,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "d4d3",
+              "san": "d3+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e4d2",
+              "san": "Nd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "a5f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "g4f5",
+              "san": "gxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 22,
+                "black": 20
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -548,
+            "normalized_score_text": "cp -548"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a6c5",
+            "a1d1",
+            "a5a6",
+            "e2f3",
+            "a6c6",
+            "d1d4",
+            "d8c7",
+            "f5e5",
+            "c7b6",
+            "d4b4",
+            "b6a5",
+            "b4e4",
+            "c6e4",
+            "e5e4",
+            "h8f8",
+            "f3g2"
+          ],
+          "pv_san": [
+            "Nac5",
+            "Rd1",
+            "Qa6+",
+            "Kf3",
+            "Qc6",
+            "Rxd4+",
+            "Kc7",
+            "Qe5+",
+            "Kb6",
+            "Rb4+",
+            "Ka5",
+            "Rxe4",
+            "Qxe4+",
+            "Qxe4",
+            "Rhf8+",
+            "Kg2"
+          ],
+          "first_move_uci": "a6c5",
+          "first_move_san": "Nac5",
+          "completed_depth": 10,
+          "selective_depth": 24,
+          "nodes": 94694,
+          "elapsed_seconds": 0.131,
+          "replay_facts": [
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "a5a6",
+              "san": "Qa6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "d1d4",
+              "san": "Rxd4+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 8,
+              "side": "white",
+              "uci": "f5e5",
+              "san": "Qe5+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "d4b4",
+              "san": "Rb4+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 12,
+              "side": "white",
+              "uci": "b4e4",
+              "san": "Rxe4",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 13,
+              "side": "black",
+              "uci": "c6e4",
+              "san": "Qxe4+",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": true
+            },
+            {
+              "ply": 14,
+              "side": "white",
+              "uci": "e5e4",
+              "san": "Qxe4",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 15,
+              "side": "black",
+              "uci": "h8f8",
+              "san": "Rhf8+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 26,
+                "black": 16
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -553,
+            "normalized_score_text": "cp -553"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5f5",
+            "g4f5",
+            "d4d3",
+            "e2e1",
+            "a6c5",
+            "a1d1"
+          ],
+          "pv_san": [
+            "Qxf5",
+            "gxf5",
+            "d3+",
+            "Ke1",
+            "Nac5",
+            "Rd1"
+          ],
+          "first_move_uci": "a5f5",
+          "first_move_san": "Qxf5",
+          "completed_depth": 10,
+          "selective_depth": 20,
+          "nodes": 94694,
+          "elapsed_seconds": 0.131,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "g4f5",
+              "san": "gxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "d4d3",
+              "san": "d3+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 22,
+                "black": 20
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -615,
+            "normalized_score_text": "cp -615"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "e4c5",
+            "a1d1",
+            "a5b5",
+            "e2e1",
+            "b5a5",
+            "d1d2",
+            "h8e8",
+            "f5d5",
+            "d8c7",
+            "d5d4"
+          ],
+          "pv_san": [
+            "Nec5",
+            "Rd1",
+            "Qb5+",
+            "Ke1",
+            "Qa5+",
+            "Rd2",
+            "Re8",
+            "Qd5+",
+            "Kc7",
+            "Qxd4"
+          ],
+          "first_move_uci": "e4c5",
+          "first_move_san": "Nec5",
+          "completed_depth": 10,
+          "selective_depth": 15,
+          "nodes": 94694,
+          "elapsed_seconds": 0.131,
+          "replay_facts": [
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "a5b5",
+              "san": "Qb5+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "b5a5",
+              "san": "Qa5+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 8,
+              "side": "white",
+              "uci": "f5d5",
+              "san": "Qd5+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "d5d4",
+              "san": "Qxd4",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 31,
+                "black": 28
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "DOTn5",
+      "position_fen": "r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "side_to_move": "black",
+      "multipv_requested": 5,
+      "limit": {
+        "kind": "nodes",
+        "value": 100000
+      },
+      "uci_position_command": "position fen r2k3r/pp4p1/n7/q4Q2/3pn1P1/B3P2P/PP2KP2/R4B1R b - - 0 19",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 5"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go nodes 100000",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.140869,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 226,
+            "normalized_score_text": "cp 226"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 998,
+            "draws": 2,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5d2",
+            "e2f3",
+            "d2f2",
+            "f3e4",
+            "f2e3",
+            "e4d5",
+            "a6c7",
+            "d5c5",
+            "h8e8",
+            "c5c4"
+          ],
+          "pv_san": [
+            "Qd2+",
+            "Kf3",
+            "Qxf2+",
+            "Kxe4",
+            "Qxe3+",
+            "Kd5",
+            "Nc7+",
+            "Kc5",
+            "Re8",
+            "Kc4"
+          ],
+          "first_move_uci": "a5d2",
+          "first_move_san": "Qd2+",
+          "completed_depth": 11,
+          "selective_depth": 18,
+          "nodes": 100035,
+          "elapsed_seconds": 0.136,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5d2",
+              "san": "Qd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "d2f2",
+              "san": "Qxf2+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "f3e4",
+              "san": "Kxe4",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f2e3",
+              "san": "Qxe3+",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "a6c7",
+              "san": "Nc7+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 29,
+                "black": 26
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -455,
+            "normalized_score_text": "cp -455"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "d4d3",
+            "e2f3",
+            "e4d2",
+            "f3g3",
+            "a5f5",
+            "g4f5",
+            "d2f1",
+            "a1f1",
+            "b7b5",
+            "b2b3",
+            "b5b4"
+          ],
+          "pv_san": [
+            "d3+",
+            "Kf3",
+            "Nd2+",
+            "Kg3",
+            "Qxf5",
+            "gxf5",
+            "Nxf1+",
+            "Raxf1",
+            "b5",
+            "b3",
+            "b4"
+          ],
+          "first_move_uci": "d4d3",
+          "first_move_san": "d3+",
+          "completed_depth": 11,
+          "selective_depth": 19,
+          "nodes": 100035,
+          "elapsed_seconds": 0.136,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "d4d3",
+              "san": "d3+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e4d2",
+              "san": "Nd2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "a5f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "g4f5",
+              "san": "gxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "d2f1",
+              "san": "Nxf1+",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": true
+            },
+            {
+              "ply": 8,
+              "side": "white",
+              "uci": "a1f1",
+              "san": "Raxf1",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 19,
+                "black": 17
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -483,
+            "normalized_score_text": "cp -483"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a6c5",
+            "a1d1"
+          ],
+          "pv_san": [
+            "Nac5",
+            "Rd1"
+          ],
+          "first_move_uci": "a6c5",
+          "first_move_san": "Nac5",
+          "completed_depth": 11,
+          "selective_depth": 12,
+          "nodes": 100035,
+          "elapsed_seconds": 0.136,
+          "replay_facts": [
+            {
+              "fact": "no_capture_or_check_in_replayed_pv",
+              "plies_replayed": 2
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -553,
+            "normalized_score_text": "cp -553"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "a5f5",
+            "g4f5",
+            "d4d3",
+            "e2e1",
+            "a6c5",
+            "a1d1"
+          ],
+          "pv_san": [
+            "Qxf5",
+            "gxf5",
+            "d3+",
+            "Ke1",
+            "Nac5",
+            "Rd1"
+          ],
+          "first_move_uci": "a5f5",
+          "first_move_san": "Qxf5",
+          "completed_depth": 10,
+          "selective_depth": 20,
+          "nodes": 100035,
+          "elapsed_seconds": 0.136,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "a5f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "g4f5",
+              "san": "gxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "d4d3",
+              "san": "d3+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 22,
+                "black": 20
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -615,
+            "normalized_score_text": "cp -615"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "e4c5",
+            "a1d1",
+            "a5b5",
+            "e2e1",
+            "b5a5",
+            "d1d2",
+            "h8e8",
+            "f5d5",
+            "d8c7",
+            "d5d4"
+          ],
+          "pv_san": [
+            "Nec5",
+            "Rd1",
+            "Qb5+",
+            "Ke1",
+            "Qa5+",
+            "Rd2",
+            "Re8",
+            "Qd5+",
+            "Kc7",
+            "Qxd4"
+          ],
+          "first_move_uci": "e4c5",
+          "first_move_san": "Nec5",
+          "completed_depth": 10,
+          "selective_depth": 15,
+          "nodes": 100035,
+          "elapsed_seconds": 0.136,
+          "replay_facts": [
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "a5b5",
+              "san": "Qb5+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "b5a5",
+              "san": "Qa5+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 8,
+              "side": "white",
+              "uci": "f5d5",
+              "san": "Qd5+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "d5d4",
+              "san": "Qxd4",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 31,
+                "black": 29
+              },
+              "final": {
+                "white": 31,
+                "black": 28
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sJ9",
+      "position_fen": "r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "side_to_move": "black",
+      "multipv_requested": 1,
+      "limit": {
+        "kind": "depth",
+        "value": 10
+      },
+      "uci_position_command": "position fen r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 1"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go depth 10",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.005955,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 353,
+            "normalized_score_text": "cp 353"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "e8e1",
+            "g1h2",
+            "e1c1",
+            "a1c1",
+            "f4h6",
+            "h2g1",
+            "h6c1",
+            "c2d1",
+            "a8e8",
+            "g3e3"
+          ],
+          "pv_san": [
+            "Re1+",
+            "Kh2",
+            "Rxc1",
+            "Rxc1",
+            "Qh6+",
+            "Kg1",
+            "Qxc1+",
+            "Bd1",
+            "Re8",
+            "Re3"
+          ],
+          "first_move_uci": "e8e1",
+          "first_move_san": "Re1+",
+          "completed_depth": 10,
+          "selective_depth": 14,
+          "nodes": 1499,
+          "elapsed_seconds": 0.002,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "a1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f4h6",
+              "san": "Qh6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "h6c1",
+              "san": "Qxc1+",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 25,
+                "black": 26
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sJ9",
+      "position_fen": "r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "side_to_move": "black",
+      "multipv_requested": 1,
+      "limit": {
+        "kind": "nodes",
+        "value": 100000
+      },
+      "uci_position_command": "position fen r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 1"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go nodes 100000",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.188084,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 383,
+            "normalized_score_text": "cp 383"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "e8e1",
+            "g1h2",
+            "e1c1",
+            "a1c1",
+            "f4h6",
+            "h2g1",
+            "h6c1",
+            "c3d1",
+            "a8e8",
+            "d3c3",
+            "g7g6",
+            "g3d3",
+            "a7a5",
+            "c3d2",
+            "c1d2",
+            "d3d2",
+            "e8e1",
+            "g1h2",
+            "g4d1",
+            "d2d1",
+            "e1e2",
+            "d1c1",
+            "e2f2",
+            "h2g3"
+          ],
+          "pv_san": [
+            "Re1+",
+            "Kh2",
+            "Rxc1",
+            "Rxc1",
+            "Qh6+",
+            "Kg1",
+            "Qxc1+",
+            "Nd1",
+            "Re8",
+            "Qc3",
+            "g6",
+            "Rd3",
+            "a5",
+            "Qd2",
+            "Qxd2",
+            "Rxd2",
+            "Re1+",
+            "Kh2",
+            "Bxd1",
+            "Rxd1",
+            "Re2",
+            "Rc1",
+            "Rxf2",
+            "Kg3"
+          ],
+          "first_move_uci": "e8e1",
+          "first_move_san": "Re1+",
+          "completed_depth": 16,
+          "selective_depth": 34,
+          "nodes": 100054,
+          "elapsed_seconds": 0.183,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "a1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f4h6",
+              "san": "Qh6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "h6c1",
+              "san": "Qxc1+",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": true
+            },
+            {
+              "ply": 15,
+              "side": "black",
+              "uci": "c1d2",
+              "san": "Qxd2",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 16,
+              "side": "white",
+              "uci": "d3d2",
+              "san": "Rxd2",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 17,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 19,
+              "side": "black",
+              "uci": "g4d1",
+              "san": "Bxd1",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 20,
+              "side": "white",
+              "uci": "d2d1",
+              "san": "Rxd1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 23,
+              "side": "black",
+              "uci": "e2f2",
+              "san": "Rxf2",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 12,
+                "black": 14
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sJ9",
+      "position_fen": "r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "side_to_move": "black",
+      "multipv_requested": 3,
+      "limit": {
+        "kind": "depth",
+        "value": 10
+      },
+      "uci_position_command": "position fen r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 3"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go depth 10",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.017909,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 343,
+            "normalized_score_text": "cp 343"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "e8e1",
+            "g1h2",
+            "e1c1",
+            "a1c1",
+            "f4h6",
+            "h2g1",
+            "h6c1",
+            "c2d1",
+            "g4d1",
+            "d3d1",
+            "c1b2"
+          ],
+          "pv_san": [
+            "Re1+",
+            "Kh2",
+            "Rxc1",
+            "Rxc1",
+            "Qh6+",
+            "Kg1",
+            "Qxc1+",
+            "Bd1",
+            "Bxd1",
+            "Qxd1",
+            "Qxb2"
+          ],
+          "first_move_uci": "e8e1",
+          "first_move_san": "Re1+",
+          "completed_depth": 10,
+          "selective_depth": 19,
+          "nodes": 13011,
+          "elapsed_seconds": 0.013,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "a1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f4h6",
+              "san": "Qh6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "h6c1",
+              "san": "Qxc1+",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": true
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "g4d1",
+              "san": "Bxd1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "d3d1",
+              "san": "Qxd1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 11,
+              "side": "black",
+              "uci": "c1b2",
+              "san": "Qxb2",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 21,
+                "black": 23
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -637,
+            "normalized_score_text": "cp -637"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4f5",
+            "d3f5",
+            "g4f5",
+            "c2f5",
+            "b5b4",
+            "g3e3",
+            "e8e3",
+            "f2e3",
+            "b4c3",
+            "b2c3",
+            "g7g6",
+            "f5d3",
+            "a8e8",
+            "c3c4"
+          ],
+          "pv_san": [
+            "Qf5",
+            "Qxf5",
+            "Bxf5",
+            "Bxf5",
+            "b4",
+            "Re3",
+            "Rxe3",
+            "fxe3",
+            "bxc3",
+            "bxc3",
+            "g6",
+            "Bd3",
+            "Re8",
+            "c4"
+          ],
+          "first_move_uci": "f4f5",
+          "first_move_san": "Qf5",
+          "completed_depth": 10,
+          "selective_depth": 20,
+          "nodes": 13011,
+          "elapsed_seconds": 0.013,
+          "replay_facts": [
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "d3f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "g4f5",
+              "san": "Bxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "c2f5",
+              "san": "Bxf5",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "e8e3",
+              "san": "Rxe3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 8,
+              "side": "white",
+              "uci": "f2e3",
+              "san": "fxe3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "b4c3",
+              "san": "bxc3",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "b2c3",
+              "san": "bxc3",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 16,
+                "black": 13
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -643,
+            "normalized_score_text": "cp -643"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4g3",
+            "d3g3",
+            "e8e1",
+            "g1h2",
+            "a8e8",
+            "f2f3"
+          ],
+          "pv_san": [
+            "Qxg3",
+            "Qxg3",
+            "Re1+",
+            "Kh2",
+            "Rae8",
+            "f3"
+          ],
+          "first_move_uci": "f4g3",
+          "first_move_san": "Qxg3",
+          "completed_depth": 10,
+          "selective_depth": 15,
+          "nodes": 13011,
+          "elapsed_seconds": 0.013,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "f4g3",
+              "san": "Qxg3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "d3g3",
+              "san": "Qxg3",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 28,
+                "black": 22
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sJ9",
+      "position_fen": "r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "side_to_move": "black",
+      "multipv_requested": 3,
+      "limit": {
+        "kind": "nodes",
+        "value": 100000
+      },
+      "uci_position_command": "position fen r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 3"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go nodes 100000",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.158174,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 411,
+            "normalized_score_text": "cp 411"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "e8e1",
+            "g1h2",
+            "e1c1",
+            "a1c1",
+            "f4h6",
+            "h2g1",
+            "h6c1",
+            "g1h2",
+            "a8e8",
+            "f2f3",
+            "g4e6",
+            "c3e4",
+            "c1h6",
+            "h2g1",
+            "f6h5",
+            "g3g5",
+            "f7f5",
+            "g5h5",
+            "h6h5",
+            "e4d6"
+          ],
+          "pv_san": [
+            "Re1+",
+            "Kh2",
+            "Rxc1",
+            "Rxc1",
+            "Qh6+",
+            "Kg1",
+            "Qxc1+",
+            "Kh2",
+            "Re8",
+            "f3",
+            "Be6",
+            "Ne4",
+            "Qh6+",
+            "Kg1",
+            "Nh5",
+            "Rg5",
+            "f5",
+            "Rxh5",
+            "Qxh5",
+            "Nd6"
+          ],
+          "first_move_uci": "e8e1",
+          "first_move_san": "Re1+",
+          "completed_depth": 15,
+          "selective_depth": 21,
+          "nodes": 100025,
+          "elapsed_seconds": 0.153,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "a1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f4h6",
+              "san": "Qh6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "h6c1",
+              "san": "Qxc1+",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": true
+            },
+            {
+              "ply": 13,
+              "side": "black",
+              "uci": "c1h6",
+              "san": "Qh6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 18,
+              "side": "white",
+              "uci": "g5h5",
+              "san": "Rxh5",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 19,
+              "side": "black",
+              "uci": "h6h5",
+              "san": "Qxh5",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 20,
+                "black": 23
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -607,
+            "normalized_score_text": "cp -607"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4f5",
+            "d3f5",
+            "g4f5",
+            "c2f5",
+            "e8e1",
+            "g1h2",
+            "a8e8",
+            "g3e3",
+            "e8e3",
+            "f2e3",
+            "e1c1",
+            "a1c1",
+            "f6g4",
+            "f5g4"
+          ],
+          "pv_san": [
+            "Qf5",
+            "Qxf5",
+            "Bxf5",
+            "Bxf5",
+            "Re1+",
+            "Kh2",
+            "Rae8",
+            "Re3",
+            "R8xe3",
+            "fxe3",
+            "Rxc1",
+            "Rxc1",
+            "Ng4+",
+            "Bxg4"
+          ],
+          "first_move_uci": "f4f5",
+          "first_move_san": "Qf5",
+          "completed_depth": 15,
+          "selective_depth": 18,
+          "nodes": 100025,
+          "elapsed_seconds": 0.153,
+          "replay_facts": [
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "d3f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "g4f5",
+              "san": "Bxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "c2f5",
+              "san": "Bxf5",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "e8e3",
+              "san": "R8xe3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "f2e3",
+              "san": "fxe3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 11,
+              "side": "black",
+              "uci": "e1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 12,
+              "side": "white",
+              "uci": "a1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 13,
+              "side": "black",
+              "uci": "f6g4",
+              "san": "Ng4+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 14,
+              "side": "white",
+              "uci": "f5g4",
+              "san": "Bxg4",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 16,
+                "black": 6
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -647,
+            "normalized_score_text": "cp -647"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4g3",
+            "d3g3"
+          ],
+          "pv_san": [
+            "Qxg3",
+            "Qxg3"
+          ],
+          "first_move_uci": "f4g3",
+          "first_move_san": "Qxg3",
+          "completed_depth": 15,
+          "selective_depth": 25,
+          "nodes": 100025,
+          "elapsed_seconds": 0.153,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "f4g3",
+              "san": "Qxg3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "d3g3",
+              "san": "Qxg3",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 28,
+                "black": 22
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sJ9",
+      "position_fen": "r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "side_to_move": "black",
+      "multipv_requested": 5,
+      "limit": {
+        "kind": "depth",
+        "value": 10
+      },
+      "uci_position_command": "position fen r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 5"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go depth 10",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.017123,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 314,
+            "normalized_score_text": "cp 314"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "e8e1",
+            "g1h2",
+            "e1c1",
+            "a1c1",
+            "f4h6",
+            "g3h3",
+            "h6c1",
+            "h3e3"
+          ],
+          "pv_san": [
+            "Re1+",
+            "Kh2",
+            "Rxc1",
+            "Rxc1",
+            "Qh6+",
+            "Rh3",
+            "Qxc1",
+            "Re3"
+          ],
+          "first_move_uci": "e8e1",
+          "first_move_san": "Re1+",
+          "completed_depth": 10,
+          "selective_depth": 15,
+          "nodes": 14704,
+          "elapsed_seconds": 0.012,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "a1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f4h6",
+              "san": "Qh6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "h6c1",
+              "san": "Qxc1",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 25,
+                "black": 26
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -535,
+            "normalized_score_text": "cp -535"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4g3",
+            "d3g3",
+            "e8e1",
+            "g1h2",
+            "b5b4",
+            "f2f3"
+          ],
+          "pv_san": [
+            "Qxg3",
+            "Qxg3",
+            "Re1+",
+            "Kh2",
+            "b4",
+            "f3"
+          ],
+          "first_move_uci": "f4g3",
+          "first_move_san": "Qxg3",
+          "completed_depth": 10,
+          "selective_depth": 14,
+          "nodes": 14704,
+          "elapsed_seconds": 0.012,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "f4g3",
+              "san": "Qxg3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "d3g3",
+              "san": "Qxg3",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 28,
+                "black": 22
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -586,
+            "normalized_score_text": "cp -586"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4f5",
+            "d3f5",
+            "e8e1",
+            "g1h2"
+          ],
+          "pv_san": [
+            "Qf5",
+            "Qxf5",
+            "Re1+",
+            "Kh2"
+          ],
+          "first_move_uci": "f4f5",
+          "first_move_san": "Qf5",
+          "completed_depth": 10,
+          "selective_depth": 13,
+          "nodes": 14704,
+          "elapsed_seconds": 0.012,
+          "replay_facts": [
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "d3f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 33,
+                "black": 22
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -646,
+            "normalized_score_text": "cp -646"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4d6",
+            "c1g5",
+            "g8f8",
+            "g5f6",
+            "d6f6",
+            "g3g4"
+          ],
+          "pv_san": [
+            "Qd6",
+            "Bg5",
+            "Kf8",
+            "Bxf6",
+            "Qxf6",
+            "Rxg4"
+          ],
+          "first_move_uci": "f4d6",
+          "first_move_san": "Qd6",
+          "completed_depth": 10,
+          "selective_depth": 18,
+          "nodes": 14704,
+          "elapsed_seconds": 0.012,
+          "replay_facts": [
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "g5f6",
+              "san": "Bxf6",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "d6f6",
+              "san": "Qxf6",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "g3g4",
+              "san": "Rxg4",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 30,
+                "black": 25
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -749,
+            "normalized_score_text": "cp -749"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4b8",
+            "c1g5",
+            "g4h5",
+            "g5f6",
+            "h5g6",
+            "g3g6",
+            "h7g6",
+            "f6h4",
+            "b5b4",
+            "c3a4",
+            "b8h2",
+            "g1h2"
+          ],
+          "pv_san": [
+            "Qb8",
+            "Bg5",
+            "Bh5",
+            "Bxf6",
+            "Bg6",
+            "Rxg6",
+            "hxg6",
+            "Bh4",
+            "b4",
+            "Na4",
+            "Qh2+",
+            "Kxh2"
+          ],
+          "first_move_uci": "f4b8",
+          "first_move_san": "Qb8",
+          "completed_depth": 10,
+          "selective_depth": 13,
+          "nodes": 14704,
+          "elapsed_seconds": 0.012,
+          "replay_facts": [
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "g5f6",
+              "san": "Bxf6",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "g3g6",
+              "san": "Rxg6",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "h7g6",
+              "san": "hxg6",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 11,
+              "side": "black",
+              "uci": "b8h2",
+              "san": "Qh2+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 12,
+              "side": "white",
+              "uci": "g1h2",
+              "san": "Kxh2",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 28,
+                "black": 16
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "position_id": "00sJ9",
+      "position_fen": "r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "side_to_move": "black",
+      "multipv_requested": 5,
+      "limit": {
+        "kind": "nodes",
+        "value": 100000
+      },
+      "uci_position_command": "position fen r3r1k1/p4ppp/2p2n2/1p6/3P1qb1/2NQ2R1/PPB2PP1/R1B3K1 b - - 6 18",
+      "uci_setoption_commands": [
+        "setoption name Threads value 1",
+        "setoption name Hash value 64",
+        "setoption name UCI_ShowWDL value True",
+        "setoption name MultiPV value 5"
+      ],
+      "uci_new_game_command": "ucinewgame",
+      "uci_go_command": "go nodes 100000",
+      "uci_options": {
+        "Threads": 1,
+        "Hash": 64,
+        "UCI_ShowWDL": true
+      },
+      "wall_elapsed_seconds": 0.16106,
+      "lines": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": 396,
+            "normalized_score_text": "cp 396"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 1000,
+            "draws": 0,
+            "losses": 0,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "e8e1",
+            "g1h2",
+            "e1c1",
+            "a1c1",
+            "f4h6",
+            "h2g1",
+            "h6c1",
+            "c2d1",
+            "g4d1",
+            "d3d1",
+            "c1b2",
+            "d4d5",
+            "a8d8",
+            "d5d6",
+            "b2b4",
+            "g3d3",
+            "g7g6",
+            "g2g3",
+            "g8g7",
+            "g1g2",
+            "h7h5"
+          ],
+          "pv_san": [
+            "Re1+",
+            "Kh2",
+            "Rxc1",
+            "Rxc1",
+            "Qh6+",
+            "Kg1",
+            "Qxc1+",
+            "Bd1",
+            "Bxd1",
+            "Qxd1",
+            "Qxb2",
+            "d5",
+            "Rd8",
+            "d6",
+            "Qb4",
+            "Rd3",
+            "g6",
+            "g3",
+            "Kg7",
+            "Kg2",
+            "h5"
+          ],
+          "first_move_uci": "e8e1",
+          "first_move_san": "Re1+",
+          "completed_depth": 14,
+          "selective_depth": 37,
+          "nodes": 100042,
+          "elapsed_seconds": 0.156,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "a1c1",
+              "san": "Rxc1",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "f4h6",
+              "san": "Qh6+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "h6c1",
+              "san": "Qxc1+",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": true
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "g4d1",
+              "san": "Bxd1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "d3d1",
+              "san": "Qxd1",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 11,
+              "side": "black",
+              "uci": "c1b2",
+              "san": "Qxb2",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 21,
+                "black": 23
+              }
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -625,
+            "normalized_score_text": "cp -625"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4f5",
+            "d3f5",
+            "e8e1",
+            "g1h2",
+            "g4f5",
+            "c2f5",
+            "b5b4",
+            "g3e3",
+            "e1e3",
+            "f2e3",
+            "b4c3",
+            "b2c3"
+          ],
+          "pv_san": [
+            "Qf5",
+            "Qxf5",
+            "Re1+",
+            "Kh2",
+            "Bxf5",
+            "Bxf5",
+            "b4",
+            "Re3",
+            "Rxe3",
+            "fxe3",
+            "bxc3",
+            "bxc3"
+          ],
+          "first_move_uci": "f4f5",
+          "first_move_san": "Qf5",
+          "completed_depth": 14,
+          "selective_depth": 17,
+          "nodes": 100042,
+          "elapsed_seconds": 0.156,
+          "replay_facts": [
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "d3f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "g4f5",
+              "san": "Bxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "c2f5",
+              "san": "Bxf5",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "e1e3",
+              "san": "Rxe3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "f2e3",
+              "san": "fxe3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 11,
+              "side": "black",
+              "uci": "b4c3",
+              "san": "bxc3",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 12,
+              "side": "white",
+              "uci": "b2c3",
+              "san": "bxc3",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 16,
+                "black": 13
+              }
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -696,
+            "normalized_score_text": "cp -696"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4d6",
+            "c1g5",
+            "h7h5",
+            "g5f6",
+            "d6f6",
+            "d3h7",
+            "g8f8",
+            "c3e4",
+            "f6f4",
+            "h7h8",
+            "f8e7",
+            "h8g7",
+            "g4f5"
+          ],
+          "pv_san": [
+            "Qd6",
+            "Bg5",
+            "h5",
+            "Bxf6",
+            "Qxf6",
+            "Qh7+",
+            "Kf8",
+            "Ne4",
+            "Qf4",
+            "Qh8+",
+            "Ke7",
+            "Qxg7",
+            "Bf5"
+          ],
+          "first_move_uci": "f4d6",
+          "first_move_san": "Qd6",
+          "completed_depth": 14,
+          "selective_depth": 20,
+          "nodes": 100042,
+          "elapsed_seconds": 0.156,
+          "replay_facts": [
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "g5f6",
+              "san": "Bxf6",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 5,
+              "side": "black",
+              "uci": "d6f6",
+              "san": "Qxf6",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "d3h7",
+              "san": "Qh7+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "h7h8",
+              "san": "Qh8+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 12,
+              "side": "white",
+              "uci": "h8g7",
+              "san": "Qxg7",
+              "capture": true,
+              "captured_piece": "pawn",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 30,
+                "black": 27
+              }
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -709,
+            "normalized_score_text": "cp -709"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4g3",
+            "d3g3",
+            "e8e1",
+            "g1h2",
+            "a8e8",
+            "c2d3",
+            "b5b4",
+            "c3e4",
+            "f6e4",
+            "d3e4",
+            "f7f5"
+          ],
+          "pv_san": [
+            "Qxg3",
+            "Qxg3",
+            "Re1+",
+            "Kh2",
+            "Rae8",
+            "Bd3",
+            "b4",
+            "Ne4",
+            "Nxe4",
+            "Bxe4",
+            "f5"
+          ],
+          "first_move_uci": "f4g3",
+          "first_move_san": "Qxg3",
+          "completed_depth": 14,
+          "selective_depth": 23,
+          "nodes": 100042,
+          "elapsed_seconds": 0.156,
+          "replay_facts": [
+            {
+              "ply": 1,
+              "side": "black",
+              "uci": "f4g3",
+              "san": "Qxg3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 2,
+              "side": "white",
+              "uci": "d3g3",
+              "san": "Qxg3",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 3,
+              "side": "black",
+              "uci": "e8e1",
+              "san": "Re1+",
+              "capture": false,
+              "captured_piece": null,
+              "gives_check": true
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "f6e4",
+              "san": "Nxe4",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 10,
+              "side": "white",
+              "uci": "d3e4",
+              "san": "Bxe4",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 25,
+                "black": 19
+              }
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "evaluation": {
+            "perspective": "side_to_move_at_root",
+            "side": "black",
+            "type": "centipawns",
+            "value": -808,
+            "normalized_score_text": "cp -808"
+          },
+          "wdl": {
+            "perspective": "side_to_move_at_root",
+            "wins": 0,
+            "draws": 0,
+            "losses": 1000,
+            "unit": "per_1000_games"
+          },
+          "pv_uci": [
+            "f4b8",
+            "c1g5",
+            "g7g6",
+            "g5f6",
+            "g4f5",
+            "d3f5",
+            "b8g3",
+            "f2g3",
+            "g6f5",
+            "f6e5",
+            "e8e5",
+            "d4e5",
+            "b5b4"
+          ],
+          "pv_san": [
+            "Qb8",
+            "Bg5",
+            "g6",
+            "Bxf6",
+            "Bf5",
+            "Qxf5",
+            "Qxg3",
+            "fxg3",
+            "gxf5",
+            "Be5",
+            "Rxe5",
+            "dxe5",
+            "b4"
+          ],
+          "first_move_uci": "f4b8",
+          "first_move_san": "Qb8",
+          "completed_depth": 14,
+          "selective_depth": 18,
+          "nodes": 100042,
+          "elapsed_seconds": 0.156,
+          "replay_facts": [
+            {
+              "ply": 4,
+              "side": "white",
+              "uci": "g5f6",
+              "san": "Bxf6",
+              "capture": true,
+              "captured_piece": "knight",
+              "gives_check": false
+            },
+            {
+              "ply": 6,
+              "side": "white",
+              "uci": "d3f5",
+              "san": "Qxf5",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 7,
+              "side": "black",
+              "uci": "b8g3",
+              "san": "Qxg3",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "ply": 8,
+              "side": "white",
+              "uci": "f2g3",
+              "san": "fxg3",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 9,
+              "side": "black",
+              "uci": "g6f5",
+              "san": "gxf5",
+              "capture": true,
+              "captured_piece": "queen",
+              "gives_check": false
+            },
+            {
+              "ply": 11,
+              "side": "black",
+              "uci": "e8e5",
+              "san": "Rxe5",
+              "capture": true,
+              "captured_piece": "bishop",
+              "gives_check": false
+            },
+            {
+              "ply": 12,
+              "side": "white",
+              "uci": "d4e5",
+              "san": "dxe5",
+              "capture": true,
+              "captured_piece": "rook",
+              "gives_check": false
+            },
+            {
+              "fact": "material_count_at_pv_end",
+              "initial": {
+                "white": 33,
+                "black": 31
+              },
+              "final": {
+                "white": 16,
+                "black": 11
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
