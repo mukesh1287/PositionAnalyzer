@@ -12,18 +12,18 @@
 
 - `analyze.py` uses a local Stockfish UCI executable for engine analysis.
 - `convert.py` consumes recorded engine output and drafts narrow observation-puzzle candidates.
-- `data/positions.json` is the frozen sample input; `results/` contains recorded output; `reports/analysis.md` documents the experiment and limitations.
+- `data/positions.json` is the frozen sample input; `results/` contains recorded output. `README.md` is the single project summary and experiment record.
 - `python-chess` may parse boards and replay lines, but Stockfish is the source of engine evaluations and principal variations.
 - Preserve source metadata, raw engine data, replay-derived facts, and ChessBud interpretation as distinct data.
 - Do not present a Stockfish score/PV or source theme as a pedagogical concept without explaining the interpretation.
 
 ## LLM concept-matching exploration (paused)
 
-- The user manually tried local Qwen3 30B A3B with an outpost concept prompt and one middlegame FEN. See the current research section in `README.md` for the exact position and observed results.
+- The user manually tried local Qwen3 30B A3B with an outpost concept prompt based on ideas from Jeremy Silman's *How to Reassess Your Chess*, using one middlegame FEN. See `README.md` for the exact position and observed results.
 - First, Qwen misread the FEN and proposed c5; it later corrected the pawn-chase point after being challenged.
 - With a board representation and no supplied target square, it proposed d6 but did not establish which side's knight could use it, practical reachability, or useful influence. This was an uncertain result.
 - These informal prompts are evidence that board parsing by the LLM is a problem and that a board diagram alone has not shown strategic matching to be reliable. They are not a benchmark and do not establish a general conclusion about Qwen.
-- No model training, fine-tuning, LLM integration, or large-scale game filtering has been implemented. Qwen was only a local trial model; the concept guide would be prompt context, not model training.
+- No model training, fine-tuning, LLM integration, or large-scale game filtering has been implemented. Qwen was only a local trial model; the book-based concept guide was intended as prompt context, not model training.
 - The user has paused this exploration. Do not start implementing an LLM pipeline unless asked.
 
 ## If the user resumes the LLM experiment
